@@ -1,0 +1,20 @@
+# 数据：为保证可复现，由 tools/gen_dataset.py 生成（固定随机种子），只提交生成脚本
+data/movies.csv
+data/ratings.csv
+
+# 运行产物
+output/
+web/data/dashboard.json
+web/data/recs.json
+web/data/metrics.json
+
+# Python / Spark 临时文件
+__pycache__/
+*.pyc
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# 课程作业原始文档
+实验五 数据分析系统的设计与实现.docx
